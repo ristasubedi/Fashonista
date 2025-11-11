@@ -148,9 +148,6 @@ Contributions are welcome! Some areas to improve:
 
 This project is for educational purposes.
 
-## 👨‍💻 Author
-
-Created with ❤️ by Ujjwal Adhikari
 
 ## 🙏 Acknowledgments
 
